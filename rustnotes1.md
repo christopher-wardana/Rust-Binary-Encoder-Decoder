@@ -1,4 +1,11 @@
 # Cargo
+cargo new hello_cargo -- Creates new cargo project, this generates the toml and main.rs file.
+cargo build -- Builds debug build and makes executable file, doesn't run the executable
+./target/debug/hello_cargo -- Runs executable
+
+cargo run -- Compile and run 
+
+cargo check -- makes sure code is compilable
 
 # Vars
 let x = 5 -> This is how to delcare variable, by default rust vars are immutable
@@ -72,7 +79,13 @@ let numbers = (1, 2, 3); -- tuple initialize
 
 let second = numbers.1 -- this is the second index of the tuple
 
-let (one, two, three) = numbers; -- Assigning each value to a variable in order
+let (one, two, three) = numbers; -- Assigning each value to a variable in order 
+
+# Vectors
+let mut output = Vec::new();
+let v = vec![10, 20, 30, 40];
+
+input.iter().map(|element| element + 1).collect() -- Walks through input one elem at a time, each "element" is incremented with map() then collect() pulls the transformed item and builds a new collection with them
 
 
 
