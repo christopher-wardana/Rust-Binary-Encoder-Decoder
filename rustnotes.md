@@ -62,8 +62,17 @@ fn calculate_price_of_apples(num_of_apples:u64) -> u64 {
 
 # Arrays
 
- let a: [i32; 100] = [0; 100]; -- This initializes an array with 100 signed integers starting with 0
+let a: [i32; 100] = [0; 100]; -- This initializes an array with 100 signed integers starting with 0
 
+let nice_slice = &a[1 .. 4]; -- Getting slice of array, 2nd to 4th element
+
+
+# Tuples
+let numbers = (1, 2, 3); -- tuple initialize
+
+let second = numbers.1 -- this is the second index of the tuple
+
+let (one, two, three) = numbers; -- Assigning each value to a variable in order
 
 
 
