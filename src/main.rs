@@ -1,8 +1,8 @@
-
+use std::fs;
 
 fn main() {
-    let mut x = 5;
-    println!("The value of x is: {x}");
-    x = 6;
-    println!("The value of x is: {x}");
+    let data: Vec<u8> = fs::read("test.txt").expect("error");
+
+    let first: &u8 = &data[1];
+    println!("Check it {first}");
 }

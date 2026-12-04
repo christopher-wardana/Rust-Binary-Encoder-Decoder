@@ -1,16 +1,15 @@
-### M0 · Setup and warm-up
+### M1 · Byte viewer
 
-Build: Install Rust with rustup, create a tinywire library crate with cargo, and work through the first part of Rustlings.
+Build: A small command-line tool that reads any file and prints the offset, 16 bytes per line in hex, and the ASCII text alongside, like xxd. You'll reuse it to look at your own encoded output later.
 
-Concepts: cargo (new, build, run, test), variables and mutability, functions, control flow, ownership and borrowing basics.
+Concepts: Vec<u8> and byte slices, reading files, Result and the ? operator, iterating in chunks, hex formatting, command-line arguments.
 
 Learn from:
 
-The Rust Book, ch. 1–4 (Getting Started up to Understanding Ownership)
-Rustlings, up to and including the move semantics exercises
+Book 4.3 Slices, 8.1 Vectors, ch. 9 Error Handling, 12.1 Command Line Arguments
+std docs: fs::read, slice chunks, std::fmt (the hex formatting part)
 
 Done when:
 
-[x] cargo test runs on your empty tinywire crate
-[x] Rustlings is done through move semantics
-[x] You can explain in your own words why you can't use a value after it has been moved
+[ ] The output matches xxd on 3 different files
+[ ] A bad file path prints a friendly error instead of panicking 
