@@ -1,26 +1,31 @@
 use std::fs;
 
-fn split_rows() {
-
-}
-
 
 fn main() {
     let data: Vec<u8> = fs::read("test.txt").expect("error");
-    // let first = "Space";
-    // let second = "Hex";
+    let mut line = String::new();
+     
+    for chunks in data.chunks(16) {
+        for twos in chunks.chunks(2) {
 
+            for data in twos {
+    
+                print!("{:02x?}", data);
+                if !data.is_ascii_graphic() {
+                    line.push('.');
+                }else {
 
-
-    // let mut datastring = String::new();
-
-    for i in &data {
-        println!("{:x}", i);
+                    line.push(char::from(*data));
+                }
+                
+            }
+            print!(" ");
+        }
+        
+        print!("{line}");
+        line = "".to_string();
+        print!("\n");
     }
-
-    let sliced = &data[..3];
-
-    println!("{:x?}", sliced);
 
 
 
