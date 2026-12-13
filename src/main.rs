@@ -24,10 +24,5 @@ fn main() {
 
     println!("\n{back_to_num}");
 
-    //To do
-    // bools
-    // Check if the program above already covers floats
-    // 
-
 
 }
